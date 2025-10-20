@@ -74,15 +74,6 @@ Visit `http://localhost:5173`
 - 🥇 Gold (66-80)
 - 💎 Platinum (81-100)
 
-## 🔧 API Endpoints
-
-- `POST /api/analyze` - Analyze a GitHub profile
-- `GET /api/analysis/{username}` - Get cached analysis
-- `GET /api/leaderboard` - View top profiles
-- `GET /api/compare` - Compare two profiles
-
-**API Docs**: http://localhost:8000/api/docs
-
 ## 🚀 Deployment
 
 ### Frontend (Netlify)
